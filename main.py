@@ -1,3 +1,7 @@
+# Open Paint, draw a red circle using the circle tool, then save the file as 'test_circle.png' on the Desktop.
+
+
+
 import base64
 import ctypes
 import json
@@ -1072,3 +1076,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
